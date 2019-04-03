@@ -1,7 +1,7 @@
-Step 1 - Normalization
+Step 1 - Normalization \n
 Prepares the data for work
 
-Step 2 - Create a dictionary
+Step 2 - Create a dictionary \n
 Lower numbers most common
 
 Step 3 - Padding
