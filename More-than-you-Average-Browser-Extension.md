@@ -1,10 +1,11 @@
-## UN Human Rights Council
+## Let's Stop it - Sexual Harassment Online and Sexist Hate Speech
+
 ### Promotion, protection and enjoyment of human rights on the Internet
 
 "...condemns unequivocally online attacks against women, including sexual and gender-based violence and
 abuse of women, in particular where women journalists, media workers, public officials or others
 engaging in public debate are targeted for their expression, and calls for gender-sensitive responses that
-take into account the particular forms of online discrimination"
+take into account the particular forms of online discrimination" - UN Human Rights Council
 
 This is a browser extension that aims to do just that. It shall work on Twitter & Facebook
 Have three functionalities
