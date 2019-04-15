@@ -1,4 +1,4 @@
-## Let's Stop it - Sexual Harassment Online and Sexist Hate Speech 
+## More than you Average Browser Extension
 
 ### Promotion, protection and enjoyment of human rights on the Internet - UN Human Rights Council
 
