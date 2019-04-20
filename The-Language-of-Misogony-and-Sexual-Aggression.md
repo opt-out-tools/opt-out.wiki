@@ -1,1 +1,15 @@
-TBC
+Papers
+- Automated Hate Speech Detection and the Problem of Offensive Language
+- Automatic Identificationand Classification of MisogynisticLanguage on Twitter
+- “Real men don’t hate women”: Twitter rape threats and group identity
+- A Quality Type-aware Annotated Corpus and Lexicon for Harassment Research
+- Analyzing and learning the language for different types of harassment
+- ##NotOkay: Understanding Gender-Based Violence in Social Media
+- Gendered Conversation in a Social Game-Streaming Platform
+- Gender-Based Violence in 140 Characters or Fewer:A #BigData Case Study of Twitter
+- Vector Space Models for Automatic Misogyny Identification (Short Paper)
+
+Products
+- https://demos.co.uk/project/anti-social-media/
+- jigsaw
+- blocktogether
