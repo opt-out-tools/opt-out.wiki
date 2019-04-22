@@ -15,9 +15,9 @@ Papers
 14. [Harassment Detection on Twitter using Conversations](http://knoesis.wright.edu/sites/default/files/Venkatesh_Edupuganti_MS_Thesis.pdf)
 15. [Detecting Hate Speech Against Women in English Tweets](http://faculty.washington.edu/mdecock/papers/rahluwalia2018b.pdf)
 
-| Number | Dataset | Method | Conclusion | Remarks |
-| :----: | ------- | ------ | ---------- | ------- |
-| 1.     | Crowd source labelled tweets |  | Want to split tweets up into hate speech, offensive and not. Do this using logistic regression, naive bayes, svm | sexist -> offensive |
+| Number | Dataset | Goal | Method | Conclusion | Remarks |
+| :----: | ----------- | ---------- | ---------- | -------------- | ------- |
+| 1.     | Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm | sexist -> offensive |
 
 
 Products
