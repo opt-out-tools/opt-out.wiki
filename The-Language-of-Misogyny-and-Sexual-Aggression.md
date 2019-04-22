@@ -1,6 +1,6 @@
 Papers
 1. [Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf) 
-2 .Automatic Identificationand Classification of MisogynisticLanguage on Twitter
+2. Automatic Identificationand Classification of MisogynisticLanguage on Twitter
 3. “Real men don’t hate women”: Twitter rape threats and group identity
 4. A Quality Type-aware Annotated Corpus and Lexicon for Harassment Research
 5. Analyzing and learning the language for different types of harassment
@@ -17,7 +17,7 @@ Papers
 
 | Number | Dataset | Method | Conclusion | Remarks |
 | :----: | ------- | ------ | ---------- | ------- |
-| 1.     | Crowd source labelled tweets |  | Want to split tweets up into hate speech, offensive and not.\n Do this using logistic regression, naive bayes, svm | sexist -> offensive |
+| 1.     | Crowd source labelled tweets |  | Want to split tweets up into hate speech, offensive and not. Do this using logistic regression, naive bayes, svm | sexist -> offensive |
 
 
 Products
