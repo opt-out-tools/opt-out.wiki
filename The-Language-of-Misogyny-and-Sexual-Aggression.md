@@ -11,6 +11,7 @@ Papers
 - The Problem of Identifying Misogynist Language on Twitter (and other online social spaces)
 - Classifying Misogynistic Tweets Using a Blended Model: The AMI Shared Task in IBEREVAL 2018
 - Identification and Classification of Misogynous Tweets Using Multi-classifier Fusion
+- When a Tweet is Actually Sexist. A more Comprehensive Classification of Different Online Harassment Categories and The Challenges in NLP
 
 Products
 - https://demos.co.uk/project/anti-social-media/
