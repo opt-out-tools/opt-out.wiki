@@ -12,7 +12,7 @@ Papers
 - Classifying Misogynistic Tweets Using a Blended Model: The AMI Shared Task in IBEREVAL 2018
 - Identification and Classification of Misogynous Tweets Using Multi-classifier Fusion
 - When a Tweet is Actually Sexist. A more Comprehensive Classification of Different Online Harassment Categories and The Challenges in NLP
-- [Harassment Detection on Twitter using Conversations (http://knoesis.wright.edu/sites/default/files/Venkatesh_Edupuganti_MS_Thesis.pdf)
+- [Harassment Detection on Twitter using Conversations](http://knoesis.wright.edu/sites/default/files/Venkatesh_Edupuganti_MS_Thesis.pdf)
 
 Products
 - https://demos.co.uk/project/anti-social-media/
