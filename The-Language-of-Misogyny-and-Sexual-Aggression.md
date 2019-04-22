@@ -9,6 +9,7 @@ Papers
 - Gender-Based Violence in 140 Characters or Fewer:A #BigData Case Study of Twitter
 - Vector Space Models for Automatic Misogyny Identification (Short Paper)
 - The Problem of Identifying Misogynist Language on Twitter (and other online social spaces)
+- Classifying Misogynistic Tweets Using a Blended Model: The AMI Shared Task in IBEREVAL 2018
 
 Products
 - https://demos.co.uk/project/anti-social-media/
