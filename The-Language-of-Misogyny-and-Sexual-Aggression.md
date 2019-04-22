@@ -1,5 +1,5 @@
 Papers
-1. [Automated Hate Speech Detection and the Problem of Offensive Language] (https://arxiv.org/pdf/1703.04009.pdf) 
+1. [Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf) 
 2 .Automatic Identificationand Classification of MisogynisticLanguage on Twitter
 3. “Real men don’t hate women”: Twitter rape threats and group identity
 4. A Quality Type-aware Annotated Corpus and Lexicon for Harassment Research
@@ -21,7 +21,7 @@ Papers
 
 
 Products
-- [Demo] (https://demos.co.uk/project/anti-social-media/)
-- [Jigsaw] (https://jigsaw.google.com/)
-- blocktogether (https://blocktogether.org/)
-- [HarassMap] (https://harassmap.org/)
+- [Demo](https://demos.co.uk/project/anti-social-media/)
+- [Jigsaw](https://jigsaw.google.com/)
+- [blocktogether](https://blocktogether.org/)
+- [HarassMap](https://harassmap.org/)
