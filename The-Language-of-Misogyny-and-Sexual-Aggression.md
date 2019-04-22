@@ -10,6 +10,7 @@ Papers
 - Vector Space Models for Automatic Misogyny Identification (Short Paper)
 - The Problem of Identifying Misogynist Language on Twitter (and other online social spaces)
 - Classifying Misogynistic Tweets Using a Blended Model: The AMI Shared Task in IBEREVAL 2018
+- Identification and Classification of Misogynous Tweets Using Multi-classifier Fusion
 
 Products
 - https://demos.co.uk/project/anti-social-media/
