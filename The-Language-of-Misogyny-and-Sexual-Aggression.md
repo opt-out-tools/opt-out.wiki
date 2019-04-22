@@ -17,7 +17,7 @@ Papers
 
 | Number | Dataset | Goal | Method | Conclusion | Remarks |
 | :----: | ----------- | ---------- | ---------- | -------------- | ------- |
-| 1.     | Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm | sexist -> offensive |
+| 1.     | Compiled list of terms, searched twitter for terms, retrieved timelines of users from initial search. Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm, decision trees | sexist -> offensive |
 
 
 Products
