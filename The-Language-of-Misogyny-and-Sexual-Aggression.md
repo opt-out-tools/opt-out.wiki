@@ -7,7 +7,7 @@ Papers
 6. [##NotOkay: Understanding Gender-Based Violence in Social Media](https://aaai.org/ocs/index.php/ICWSM/ICWSM17/paper/view/15602/14794)
 7. [Gendered Conversation in a Social Game-Streaming Platform](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM17/paper/view/15629/14805)
 8. [Gender-Based Violence in 140 Characters or Fewer:A #BigData Case Study of Twitter](https://firstmonday.org/ojs/index.php/fm/article/view/6148/5190)
-9. [Vector Space Models for Automatic Misogyny Identification (Short Paper)](http://ceur-ws.org/Vol-2263/paper035.pdf)
+9. [Text Analysis in Adversarial Seings: Does Deception Leavea Stylistic Trace?](https://arxiv.org/pdf/1902.08939.pdf)
 10. [The Problem of Identifying Misogynist Language on Twitter (and other online social spaces)](https://sarahhewittsblog.files.wordpress.com/2016/06/extended-abstract-final.pdf)
 11. [Classifying Misogynistic Tweets Using a Blended Model: The AMI Shared Task in IBEREVAL 2018](http://ceur-ws.org/Vol-2150/AMI_paper5.pdf)
 12. [Identification and Classification of Misogynous Tweets Using Multi-classifier Fusion](http://ceur-ws.org/Vol-2150/AMI_paper7.pdf)
