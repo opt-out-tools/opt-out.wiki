@@ -17,6 +17,7 @@ Papers
 16. [Hateminers : Detecting Hate speech against Women](https://arxiv.org/pdf/1812.06700.pdf)
 17. [Abusive Language Detection in Online User Content](http://www.yichang-cs.com/yahoo/WWW16_Abusivedetection.pdf)
 18. [All You Need is “Love”: Evading Hate Speech Detection](https://arxiv.org/pdf/1808.09115.pdf)
+19. [Hateful Symbols or Hateful People?Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013)
 
 | Number | Dataset | Goal | Method | Conclusion | Remarks |
 | :----: | ----------- | ---------- | ---------- | -------------- | ------- |
