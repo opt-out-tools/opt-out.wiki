@@ -22,7 +22,7 @@ Papers
 | 1.     | Compiled list of terms, searched twitter for terms, retrieved timelines of users from initial search. Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm, decision trees | sexist -> offensive |
 | 2.     | From twitter, human labelled | Build dataset and study the NLP features in order to classify this. | Broke misogyny up into 5 groups: Discredit, Stereotype & Obj., Sexual Harassment and Threats of Violence, Dominance and Derailing. Used SVM, RF, NB & MPNN  and guideline from 17. | Can identify | |
 | 10.    | 5500 Tweets searched using three terms | Identify sentiment | Sentiment analysis | 68.22% +ve, 9.34% -ve | Table 1. contains a list of key words drawn from a review of research papers |
-
+| 17.    | | |  Supervised learning. Feature are N-grams, Linguistic, Syntacticand Distributional Semantics | | |
 
 Products
 - [Demo](https://demos.co.uk/project/anti-social-media/)
