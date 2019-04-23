@@ -1,6 +1,6 @@
 Papers
 1. [Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf) 
-2. [Automatic Identificationand Classification of MisogynisticLanguage on Twitter](http://personales.upv.es/prosso/resources/AnzovinoEtAl_NLDB18.pdf)
+2. [Automatic Identificationand Classification of Misogynistic Language on Twitter](http://personales.upv.es/prosso/resources/AnzovinoEtAl_NLDB18.pdf)
 3. [“Real men don’t hate women”: Twitter rape threats and group identity](http://eprints.lancs.ac.uk/77154/1/PRAGMA_4144.pdf)
 4. [A Quality Type-aware Annotated Corpus and Lexicon for Harassment Research](https://arxiv.org/pdf/1802.09416.pdf)
 5. [Analyzing and learning the language for different types of harassment](https://arxiv.org/pdf/1811.00644.pdf)
@@ -15,10 +15,12 @@ Papers
 14. [Harassment Detection on Twitter using Conversations](http://knoesis.wright.edu/sites/default/files/Venkatesh_Edupuganti_MS_Thesis.pdf)
 15. [Detecting Hate Speech Against Women in English Tweets](http://faculty.washington.edu/mdecock/papers/rahluwalia2018b.pdf)
 16. [Hateminers : Detecting Hate speech against Women](https://arxiv.org/pdf/1812.06700.pdf)
+17. [Abusive Language Detection in Online User Content](http://www.yichang-cs.com/yahoo/WWW16_Abusivedetection.pdf)
 
 | Number | Dataset | Goal | Method | Conclusion | Remarks |
 | :----: | ----------- | ---------- | ---------- | -------------- | ------- |
 | 1.     | Compiled list of terms, searched twitter for terms, retrieved timelines of users from initial search. Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm, decision trees | sexist -> offensive |
+| 2.     | From twitter, human labelled | Build dataset and study the NLP features in order to classify this. | Broke misogyny up into 5 groups: Discredit, Stereotype & Obj., Sexual Harassment and Threats of Violence, Dominance and Derailing. Used SVM, RF, NB & MPNN  and guideline from 17. | Can identify | |
 | 10.    | 5500 Tweets searched using three terms | Identify sentiment | Sentiment analysis | 68.22% +ve, 9.34% -ve | Table 1. contains a list of key words drawn from a review of research papers |
 
 
