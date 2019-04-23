@@ -25,7 +25,7 @@ Papers
 | 17.    | Comments found on Yahoo!  Finance and News and labelled by employees | Identify abuse by trialing new features and build labelled dataset |  Supervised learning. Feature are N-grams, Linguistic, Syntactic and Embeddings | Can do it, but noise, temporal and evolution of language issue | Justifications for choosing these features: N-grams -> to to not miss words in noisy data, Linguistic -> other features such as word lengthening, containing URLs etc, Syntactic -> features are essentially differ-ent types of tuples making use of the words, POS tags anddependency relations, Embeddings -> temporal/distributional aspects |
 
 Products
-- [Demo](https://demos.co.uk/project/anti-social-media/)
+- [Demos](https://demos.co.uk/project/anti-social-media/)
 - [Jigsaw](https://jigsaw.google.com/)
 - [blocktogether](https://blocktogether.org/)
 - [HarassMap](https://harassmap.org/)
