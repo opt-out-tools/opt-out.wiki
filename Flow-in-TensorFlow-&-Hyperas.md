@@ -20,3 +20,8 @@ Using the History object in Keras,a record of training loss values and metrics v
 
 ### Step 7 - Predict
 
+
+### Step 8 Hyperparameter Tuning
+Hyperparameters are all the knobs and buttons that you can twist and turn to make your model work. This can be done either by trial and error, grid search, random search or bayes optimization. 
+
+I am currently trying a random search using hyperas, a wrapper for hyperopt which is a Distributed Asynchronous Hyperparameter Optimization in Python - thanks maxpumperla!
