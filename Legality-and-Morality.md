@@ -9,6 +9,7 @@
 
 ### Terms of Service
 - Does a browser extension / mobile app (etc.) breach the Terms of Service of certain sites (i.e., the scanning and analysis of potentially personal and/or sensitive information)? Perhaps having an opt-in user agreement when downloading the extension/app can circumnavigate this issue.
+- *Example*: Twitter and Facebook do not allow the scraping of content from the site (without express written permission). If data is being scraped for a model, it is in breach of the Terms of Service. This of course is not the case when using the API (as it is not scraping), but using an API for every site (Facebook, Reddit, etc.) is not a scalable solution (and perhaps not even feasible). Perhaps written permission needs to be granted. How have apps/extensions like [Tune](https://chrome.google.com/webstore/detail/tune-experimental/gdfknffdmmjakmlikbpdngpcpbbfhbnp?hl=en) circumnavigated this problem?
 
 ### Regional, National, and International Law
 - How do regional, national, and international law differ on all of the above comments?
