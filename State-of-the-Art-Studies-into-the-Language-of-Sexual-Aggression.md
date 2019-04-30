@@ -1,4 +1,4 @@
-Papers
+## Papers
 1. [Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf) 
 2. [Automatic Identificationand Classification of Misogynistic Language on Twitter](http://personales.upv.es/prosso/resources/AnzovinoEtAl_NLDB18.pdf)
 3. [“Real men don’t hate women”: Twitter rape threats and group identity](http://eprints.lancs.ac.uk/77154/1/PRAGMA_4144.pdf)
@@ -30,8 +30,11 @@ Papers
 | 18.    | | Reproduce seven state-of-the-arthate speech detection models and show limitations | Reproduce research | Proposed detection techniques are brittle against adversaries. Adversarial training does not mitigate the attacks. Using character-level features makes the models systematically more attack-resistant than using word-level features.| Adversies - making the text noisy |
 |  19.   | | Use criteria for hate speech found in critical race theory and use it to label 16k tweets. Analyze impact of extra linguistic features as well as n-gram for identifying hate speech | | Hate speech is from men predominantly, N-gram character better than n-gram words length up to 4. Adding gender information improves F1 score. Gender-based slurs a feature. | hate speech is a precursor to hate crime |
 
+## Modelling
+A list of links pertaining to different models used to classify various types of harassment / abuse:
+- https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/kernels
 
-Products
+## Products
 - [Demos](https://demos.co.uk/project/anti-social-media/)
 - [Jigsaw](https://jigsaw.google.com/)
 - [Tune](https://github.com/conversationai/perspective-viewership-extension) (part of Jigsaw/Perspective)
