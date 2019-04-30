@@ -1,4 +1,10 @@
-## This is an overview of the workflow in tensorflow
+Currently the project comprises of:
+- No front-end
+- A sentiment analyser in tensorflow -> a simple Neural Net
+- Trained on a dataset: 20,000 troll tweets
+- Back-end flask with one API (/predict)
+
+## Sentiment Analyser workflow in tensorflow
 
 ### Step 1 - Normalization 
 This step cleans the text, removes punctuation, unicode etc.
