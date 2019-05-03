@@ -1,0 +1,4 @@
+The original strategy was to use Twitter's Premium API to build a large data set (i.e., millions of observations). This is because this project was granted access to Twitter's Premium Sandbox API. Under closer inspection of the documents, it appears that only a maximum of 5000 tweets per month from the _Search Tweets: Full-archive endpoint_ (i.e., Tweets since 2006) will be retrievable. This is because the Premium Sandbox API is limited to making 50 API requests per month to this endpoint, with each request returning a maximum of 100 tweets. One means to overcome this is to upgrade to the premium API. To return 1.25 million tweets would cost approximately €1700. Certainly not feasible at this stage without funding.
+
+The current strategy is to use the standard 7-day search Twitter API to retrieve tweets matched by keyword and known user accounts. The script could be automated daily using something like CRON.
+
