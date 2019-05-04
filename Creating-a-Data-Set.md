@@ -6,5 +6,9 @@ The original strategy was to use Twitter's Premium API to build a large data set
 One means to overcome this is to upgrade to the premium API. To return 1.25 million tweets would cost approximately €1700. Certainly not feasible at this stage without funding.
 
 ### Current Strategy
-The current strategy is to use the standard 7-day search Twitter API to retrieve tweets matched by keyword and known user accounts. The max [rate limt](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html) is 450 requests per 15 min window. The script could be automated to run continuously using something like CRON.
+The current strategy is to take a shotgun approach.
+
+- *standard 7-day search Twitter API* will be used to retrieve tweets matched by keyword or phrase (from compiled lists) and from known user accounts. The max [rate limt](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html) is 450 requests per 15 min window. The script will be automated to run continuously using something like CRON.
+- Known harassment cases in the past will be scraped using the premium sandbox API
+- Corpus available in the literature will be collected. 
 
