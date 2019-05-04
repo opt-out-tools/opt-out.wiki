@@ -14,3 +14,6 @@
 ### Regional, National, and International Law
 - How do regional, national, and international law differ on all of the above comments?
 - Is it the case that the 'product' only has to abide by local regulations?
+
+### Data Set
+- All data must be handled in line with [GDPR](https://eugdpr.org/)
