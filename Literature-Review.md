@@ -20,7 +20,7 @@
 19. [Hateful Symbols or Hateful People?Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013)
 
 | Number | Data Set | Goal | Method | Conclusion | Remarks |
-| :----: | ----------- | ---------- | ---------- | -------------- | ------- |
+| :--: | ----------- | ---------- | ---------- | -------------- | ------- |
 | 1.     | Compiled list of terms, searched twitter for terms, retrieved timelines of users from initial search. Crowd source labelled tweets | Want to split tweets up into hate speech, offensive and not |  logistic regression, naive bayes, svm, decision trees | sexist -> offensive |
 | 2.     | From twitter, human labelled | Build dataset and study the NLP features in order to classify this. | Broke misogyny up into 5 groups: Discredit, Stereotype & Obj., Sexual Harassment and Threats of Violence, Dominance and Derailing. Used SVM, RF, NB & MPNN  and guideline from 17. | Can identify | |
 | 3.     | From Caroline Craido-Perez Attack | Analyze the language surrounding sexual aggression on Twitter to detect emerging discourse communities and how they identify |  | When talked about in relation to threats and abuse, women occurred as the grammatical target of abuse/threats. Gender collocates with aggression. The gramatical actor is invisible or implied. Can also identify risk of user to be agressive based on profile | CL Corpus linguistics DA discourse analysis Collocation - sequence of words that co-occur more often than expected by chance |
