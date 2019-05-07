@@ -12,3 +12,5 @@ The current strategy is to take a shotgun approach.
 - Known harassment cases in the past will be scraped using the premium sandbox API
 - Corpus available in the literature will be collected. 
 
+### Non Twitter Data
+- https://dissenter.com/
