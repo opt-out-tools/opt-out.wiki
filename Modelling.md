@@ -15,5 +15,8 @@
 - Logistic Regression
 - Naive Bayes
 
+## Modelling Considerations
+- cross-platform data set issues. Will a data set from one platform perform on another. Should calls to the API be platform specific.
+
 ## Modelling Resources
 - https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/kernels
