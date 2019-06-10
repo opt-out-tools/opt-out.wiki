@@ -12,6 +12,4 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 
 | No. | Details | Definitions | Who | What | Remarks |
 | :--: | ----------- | ---------- | ---------- | -------------- | ------- |
-| 1. | Review - UN, EU, Amnest & academic   | Builds on the definitions by Internet
-Governance Forum (2015), “Online Abuse and Gender-Based Violence Against Women”, as well as the database
-produced by the Women’s Media Center, “Online Abuse 101”          |             |                |         |
+| 1. | Review - UN, EU, Amnesty & academic   | Builds on 2. & 7. definitions & categorises: violation of privacy, harassment, stalking, sexist hate speech, direct violence  |             |                |         |
