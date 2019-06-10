@@ -7,9 +7,10 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 5. [European Institute for Gender Equality](https://eige.europa.eu/thesaurus)
 6. [International Center for Research on Women](https://www.icrw.org/publications/technology-facilitated-gender-based-violence-what-is-it-and-how-do-we-measure-it/)
 7. [Internet Governance Forum (2015) - Online Abuse and Gender-Based Violence Against Women](https://www.intgovforum.org/multilingual/content/online-abuse-and-gender-based-violence-against-women)
-
+8. [Pew Research Center](https://www.pewinternet.org/2017/07/11/online-harassment-2017/)
 
 
 | No. | Details | Definitions | The Victims | The Perpetrators |  What | Remarks |
 | :--: | ----------- | ---------- | ------------- | ------- | -------------- | ------- | 
 | 1. | Review - UN, EU, Amnesty & academic   | Builds on 2. & 7. definitions & categorizes: violation of privacy, harassment, stalking, sexist hate speech, direct violence  |  Women, public women, young women & intersecting identities. | Perpetrators are mostly young men on social media and half of them are known to their victims. | Female politicians are targets for mob attacks. Female journalists get cyber violence and hate speech. Women academics. Women blogging about politics/identify as feminist face great risks of online abuse. Women Human Rights Defenders               | Women do not have to be internet users to be victims of cyber violence. | 
+| 7. | Size: 4250, Where: US, Year: 2017, Demo:  | | | | | |
