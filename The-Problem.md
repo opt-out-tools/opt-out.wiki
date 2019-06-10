@@ -2,7 +2,7 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 
 1. [Cyber violence and Hate Speech Online against Women](http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf)
 2. [Women's Media Centre](http://www.womensmediacenter.com/speech-project/category/online-harassment)
-3 [What is gender based violence](https://ec.europa.eu/info/policies/justice-and-fundamental-rights/gender-equality/gender-based-violence/what-gender-based-violence_en)
+3. [What is gender based violence](https://ec.europa.eu/info/policies/justice-and-fundamental-rights/gender-equality/gender-based-violence/what-gender-based-violence_en)
 4. [Violence against women: an EU-wide survey. Main results report](https://fra.europa.eu/en/publication/2014/violence-against-women-eu-wide-survey-main-results-report)
 5. [European Institute for Gender Equality](https://eige.europa.eu/thesaurus)
 6. [International Center for Research on Women](https://www.icrw.org/publications/technology-facilitated-gender-based-violence-what-is-it-and-how-do-we-measure-it/)
