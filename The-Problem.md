@@ -12,7 +12,5 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 
 | No. | Details | Definitions | The Victims | The Perpetrators |  What | Remarks |
 | :--: | ----------- | ---------- | ---------- | -------------- | -------------- | ------- |
-| 1. | Review - UN, EU, Amnesty & academic   | Builds on 2. & 7. definitions & categorizes: violation of privacy, harassment, stalking, sexist hate speech, direct violence  |  - Women, 
-- public women
-- young women 
-- intersecting identities.    | Perpetrators are mostly young men on social media and half of them are known to their victims.                | Women do not have to be internet users to be victims of cyber violence.      |
+| 1. | Review - UN, EU, Amnesty & academic   | Builds on 2. & 7. definitions & categorizes: violation of privacy, harassment, stalking, sexist hate speech, direct violence  |  Women, public women, young women & intersecting identities.
+Female politicians are overall targets for mob attacks    | Perpetrators are mostly young men on social media and half of them are known to their victims.                | Women do not have to be internet users to be victims of cyber violence.      |
