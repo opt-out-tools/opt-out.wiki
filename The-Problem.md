@@ -1,5 +1,7 @@
 Equality online does not exist. Online spaces emulate the real world and hate is no exception. As part of the UN's "Promotion, protection and enjoyment of human rights on the Internet" several specific issues of cyber violence and hate speech online against women were addressed. However other multilateral organizations have been slow to react, due to many of these new forms of violence constantly evolving and changing. Below are some studies that described and define the issue. However that still remains the projects biggest weakness, what exactly are the victims of sexual harassment and sexist hate speech online experiencing? We need to know in order to build robust barriers against this online brutality.
 
+Here we have literature at the European/Institute level about the issue.
+
 1. [European Parliament - Cyber violence and Hate Speech Online against Women](http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf)
 2. [Women's Media Centre](http://www.womensmediacenter.com/speech-project/category/online-harassment)
 3. [European Commission - What is gender based violence](https://ec.europa.eu/info/policies/justice-and-fundamental-rights/gender-equality/gender-based-violence/what-gender-based-violence_en)
@@ -10,7 +12,7 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 8. [Pew Research Center - Online Harassment 2017](https://www.pewinternet.org/2017/07/11/online-harassment-2017/)
 9. [European Institute for Gender Equality - Cyber violence against women and girls](https://eige.europa.eu/publications/cyber-violence-against-women-and-girls)
 10. [Association for Progressive Communications - Online Gender Violence](https://www.apc.org/sites/default/files/APCSubmission_UNSR_VAW_GBV.pdf)
-
+11. [Amnesty International - Toxic Twitter](https://www.amnesty.org/en/latest/research/2018/03/online-violence-against-women-chapter-1/)
 
 | No. | Details | Definitions | The Victims | The Perpetrators |  What | Remarks |
 | :--: | ----------- | ---------- | ------------- | ------- | -------------- | ------- | 
