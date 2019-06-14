@@ -17,7 +17,12 @@ The current strategy is to take a shotgun approach.
 - Datasets available in the literature will be collected. 
 - Known harassment cases in the past will be scraped (but remember that many harassing tweets maybe removed)
 - Bootstrapping - selecting some keywords to identify other keywords to use for collecting the data
-
+### Unique Nature of Twitter
+  - Hashtags:
+  - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
+  - Emojis
+  - Emojicons
+The useful resource below talks about these being used in SA
 ### Gathering Data from Twitter
 The documentation on the twitter API's is a bit of a mine field
 
@@ -38,10 +43,19 @@ The documentation on the twitter API's is a bit of a mine field
     - pro:
     - con: only get the users timeline and no more information (ie where they were mentioned retweeted etc)
 
-#### Keys of interest
+#### Tweet Metadata
+    - favorite_count:
+    - in_reply_to_X: if not null, this means this tweet is in response to another tweet
+    - retweet_count: tweets can be retweeted and the original tweet will keep this number
+
+#### User Metadata
+    - friends_count: people that the user follows
+    - followers_count: people following the user
+    - statuses_count: a status is also a tweet. In this case this is the number of tweets the user has posted
+#### Metadata of interest
 ```
-    created_at
-    id
+    created_at - information on when the tweet was created
+    id - tweet id
     text
     in_reply_to_status_id
     in_reply_to_user_id 
@@ -56,7 +70,7 @@ The documentation on the twitter API's is a bit of a mine field
     favorited
     reweeted
 ```
-
+[Useful resource](http://knoesis.wright.edu/sites/default/files/predictive-analysis-twitter_new.pdf)
 
 ### Non Twitter Data
 - https://dissenter.com/
