@@ -17,15 +17,26 @@ The current strategy is to take a shotgun approach.
 - Datasets available in the literature will be collected. 
 - Known harassment cases in the past will be scraped (but remember that many harassing tweets maybe removed)
 - Bootstrapping - selecting some keywords to identify other keywords to use for collecting the data
+
 ### Unique Nature of Twitter
   - Hashtags:
   - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
   - Emojis
   - Emojicons
 The useful resource below talks about these being used in SA
-### Gathering Data from Twitter
-The documentation on the twitter API's is a bit of a mine field
 
+### Gathering Data from Twitter
+The documentation on the twitter API's is a bit of a mine field, so I'll try and make things as clear as possible.
+
+First off there is Twitter Search API, Twitter Streaming API, Decahose and Firehose
+
+  - Search API:  find data through a search or username. Twitter’s Search API gives you access to a data set that already exists from tweets that have occurred.
+  - Streaming API: data as tweets happen in near real-time.
+  - Decahose: similar to the Twitter’s Streaming API but will return 10% of all matched tweets
+  - Firehose: similar to the Twitter’s Streaming API but will return 100% of all matched tweets
+  
+ Within the normal APIs such as search (not Decahose or Firehose), you have different levels of access such as premium enterprise etc which limit the rate at which you can retrieve data. This is not for all non-hose APIs but some such as searcg
+    
 #### Useful endpoints so far
 
 1)  Search for tweets containing word X
@@ -44,14 +55,16 @@ The documentation on the twitter API's is a bit of a mine field
     - con: only get the users timeline and no more information (ie where they were mentioned retweeted etc)
 
 #### Tweet Metadata
-    - favorite_count:
-    - in_reply_to_X: if not null, this means this tweet is in response to another tweet
-    - retweet_count: tweets can be retweeted and the original tweet will keep this number
+   
+   - favorite_count:
+   - in_reply_to_X: if not null, this means this tweet is in response to another tweet
+   - retweet_count: tweets can be retweeted and the original tweet will keep this number
 
 #### User Metadata
-    - friends_count: people that the user follows
-    - followers_count: people following the user
-    - statuses_count: a status is also a tweet. In this case this is the number of tweets the user has posted
+   - friends_count: people that the user follows
+   - followers_count: people following the user
+   - statuses_count: a status is also a tweet. In this case this is the number of tweets the user has posted
+
 #### Metadata of interest
 ```
     created_at - information on when the tweet was created
