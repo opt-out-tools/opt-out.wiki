@@ -19,7 +19,31 @@ The current strategy is to take a shotgun approach.
 ## Twitter Data Analysis
 
 ### Unique Nature of Twitter
-TBC
+Users interact on the social networking platform Twitter with each other through follows, replies, retweets, likes, quotes, and mentions. 
+
+Below is taken from the Twitter documentation:
+
+#### Follows
+If you follow someone on Twitter it means, you are subscribing to their Tweets, their updates will appear in your Home timeline and that person is able to send you Direct Messages.
+
+#### Retweets
+ A Retweet is a re-posting of a Tweet. Twitter's Retweet feature helps you and others quickly share that Tweet with all of your followers. You can Retweet your own Tweets or Tweets from someone else. Sometimes people type "RT" at the beginning of a Tweet to indicate that they are re-posting someone else's content. This isn't an official Twitter command or feature, but signifies that they are quoting another person's Tweet.
+
+
+#### Replies
+A reply is a response to another person’s Tweet. When you reply to someone else, your Tweet will show the message Replying to... when viewed in your profile page timeline. Replies from people with protected Tweets will only be visible to their followers. If someone sends you a reply and you are not following them, the reply will not appear in your Home timeline. Instead, the reply will appear in your Notifications tab. If someone sends you a reply and you are not following them, the reply will not appear in your Home timeline.
+
+#### Mentions
+A mention is a Tweet that contains another person’s username anywhere in the body of the Tweet. Visiting another account’s profile page on Twitter will not display Tweets that mention them
+
+#### Likes
+#### Quotes
+
+
+
+
+
+
   - Hashtags:
   - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
   - Emojis
