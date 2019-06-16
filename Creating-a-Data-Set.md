@@ -21,7 +21,7 @@ The current strategy is to take a shotgun approach.
 ### Unique Nature of Twitter
 Users interact on the social networking platform Twitter with each other through follows, replies, retweets, likes, quotes, and mentions. 
 
-Below is taken from the Twitter documentation:
+Below is taken from the Twitter [documentation](https://help.twitter.com/en/using-twitter/types-of-tweets):
 
 #### Follows
 If you follow someone on Twitter it means, you are subscribing to their Tweets, their updates will appear in your Home timeline and that person is able to send you Direct Messages.
