@@ -1,14 +1,11 @@
-### Original Strategy
-The original strategy was to use Twitter's Premium API to build a large dataset (i.e., millions of observations) from historical tweets, focussing on known instances/victims of online attack such as Diane Abbot or Bank Note mob attack. We thought this was possible because this project was granted access to Twitter's Premium Sandbox API. 
+## Strategy
+The original strategy was to use Twitter's Premium API to build a large dataset (i.e., millions of observations) from historical tweets, focussing on known victims/instances of online attack such as Diane Abbot or Bank Note mob attack. We thought this was possible because this project was granted access to Twitter's Premium Sandbox API. 
 
 Under closer inspection of the documentation this is no longer going to be possible. It appears that only a maximum of 5000 tweets per month from the _Search Tweets: Full-archive endpoint_ (i.e., Tweets since 2006) will be retrievable. This is because the Premium Sandbox API is limited to making 50 API requests per month to this endpoint, with each request returning a maximum of 100 tweets. It is 250 requests for the endpoint that retrieves tweets since the last 30 days.
 
 One means to overcome this is to upgrade to the premium API. To return 1.25 million tweets would cost approximately €1700. Certainly not feasible at this stage without funding.
 
 In addition to this, tweets seem to be vanishing when either twitter or the account holder flags them as abuse (good) but we have no way of getting these tweets (bad). 
-
-> Pagination: When making both data and count requests it is likely that there is more data than can be returned in a single response. When that is the case the response will include a 'next' token. The 'next' token is provided as a root-level JSON attribute. Whenever a 'next' token is provided, there is additional data to retrieve so you will need to keep making API requests.
-
 
 ### Current Strategy
 The current strategy is to take a shotgun approach.
@@ -18,24 +15,32 @@ The current strategy is to take a shotgun approach.
 - Known harassment cases in the past will be scraped (but remember that many harassing tweets maybe removed)
 - Bootstrapping - selecting some keywords to identify other keywords to use for collecting the data
 
+
+## Twitter Data Analysis
+
 ### Unique Nature of Twitter
+TBC
   - Hashtags:
   - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
   - Emojis
-  - Emojicons
-The useful resource below talks about these being used in SA
+  - Emojicons - the useful resource below talks about in sentiment analysis
 
 ### Gathering Data from Twitter
 The documentation on the twitter API's is a bit of a mine field, so I'll try and make things as clear as possible.
 
-First off there is Twitter Search API, Twitter Streaming API, Decahose and Firehose
+First off there are lots of different endpoints, but the main ones are Twitter Search API, Twitter Streaming API, Decahose and Firehose.
 
-  - Search API:  find data through a search or username. Twitter’s Search API gives you access to a data set that already exists from tweets that have occurred.
+  - Search API: find data through a search or username. Twitter’s Search API gives you access to a data set that already exists from tweets that have occurred.
   - Streaming API: data as tweets happen in near real-time.
   - Decahose: similar to the Twitter’s Streaming API but will return 10% of all matched tweets
   - Firehose: similar to the Twitter’s Streaming API but will return 100% of all matched tweets
   
- Within the normal APIs such as search (not Decahose or Firehose), you have different levels of access such as premium enterprise etc which limit the rate at which you can retrieve data. This is not for all non-hose APIs but some such as searcg
+Decahose and Firehose have different sampling algorithms to the other endpoints and attempt to return a more representative random sample.
+
+Within the non-hose APIs such as search, you then have different levels of access such as premium, enterprise etc which limit the rate at which you can retrieve data. This is not for all non-hose APIs but some such as search
+
+### Sampling
+TBC
     
 #### Useful endpoints so far
 
@@ -84,6 +89,11 @@ First off there is Twitter Search API, Twitter Streaming API, Decahose and Fireh
     reweeted
 ```
 [Useful resource](http://knoesis.wright.edu/sites/default/files/predictive-analysis-twitter_new.pdf)
+
+## Unintended Bias
+The unintended but systematic difference in performance for classification models for different demographic groups. 
+
+This is a current issue with many models such as the Perspective API which classes "You are a feminist" as toxic. We can use metrics to test for the skewness that have been built by the Jigsaw team and are derived from ROC-AUC, Equality Gap an Mann-Whitney U metrics.
 
 ### Non Twitter Data
 - https://dissenter.com/
