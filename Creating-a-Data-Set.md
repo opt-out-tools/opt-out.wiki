@@ -42,11 +42,6 @@ A mention is a Tweet that contains another person’s username anywhere in the b
 #### Likes
 #### Quotes
 
-
-
-
-
-
   - Hashtags:
   - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
   - Emojis
@@ -67,7 +62,8 @@ Decahose and Firehose have different sampling algorithms to the other endpoints 
 Within the non-hose APIs such as search, you then have different levels of access such as premium, enterprise etc which limit the rate at which you can retrieve data. This is not for all non-hose APIs but some such as search
 
 ### Sampling
-TBC
+[Search API Sampling Bias](https://static1.squarespace.com/static/57efc8e020099ef24d19f28a/t/5a1f0bfaf9619ac246332767/1511984124823/Tromble+et+al%2C+Twitter+Data+Bias%2C+Working+Paper+Nov+2017.pdf)
+[Streaming API Sampling Bias](https://arxiv.org/abs/1401.7909)
     
 #### Useful endpoints so far
 
