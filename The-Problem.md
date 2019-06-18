@@ -1,6 +1,6 @@
 Equality online does not exist. Online spaces emulate the real world and hate is no exception. As part of the UN's "Promotion, protection and enjoyment of human rights on the Internet" several specific issues of cyber violence and hate speech online against women were addressed. However other multilateral organizations have been slow to react, due to many of these new forms of violence constantly evolving and changing. Below are some studies that described and define the issue. However that still remains the projects biggest weakness, what exactly are the victims of sexual harassment and sexist hate speech online experiencing? We need to know in order to build robust barriers against this online brutality.
 
-Here we have literature at the European/Institute level about the issue.
+### Literature at the European/Institute level about the Online Gender Based Violence
 
 1. [European Parliament - Cyber violence and Hate Speech Online against Women](http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf)
 2. [Women's Media Centre](http://www.womensmediacenter.com/speech-project/category/online-harassment)
@@ -18,3 +18,5 @@ Here we have literature at the European/Institute level about the issue.
 | :--: | ----------- | ---------- | ------------- | ------- | -------------- | ------- | 
 | 1. | Review - UN, EU, Amnesty & academic   | Builds on 2. & 7. definitions & categorizes: violation of privacy, harassment, stalking, sexist hate speech, direct violence  |  Women, public women, young women & intersecting identities. | Perpetrators are mostly young men on social media and half of them are known to their victims. | Female politicians are targets for mob attacks. Female journalists get cyber violence and hate speech. Women academics. Women blogging about politics/identify as feminist face great risks of online abuse. Women Human Rights Defenders               | Women do not have to be internet users to be victims of cyber violence. | 
 | 7. | Size: 4250, Where: US, Year: 2017, Demo: Caucasian men and women | Grouped into less severe: offensive name calling, purposeful embarrassment & severe: physical threats, sustained harassment, stalking, sexual harassment. | | | | 28% of those whose most recent encounter was severe do not think of their experience as “online harassment.” Meanwhile, 32% of those who have only encountered “mild” behaviors do consider their most recent experience to be online harassment. |
+
+###
