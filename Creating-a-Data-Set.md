@@ -40,7 +40,10 @@ A reply is a response to another person’s Tweet. When you reply to someone els
 A mention is a Tweet that contains another person’s username anywhere in the body of the Tweet. Visiting another account’s profile page on Twitter will not display Tweets that mention them
 
 #### Likes
+Likes are represented by a small heart and are used to show appreciation for a Tweet. You can view the Tweets you've liked from your profile page by clicking or tapping into the Likes tab.
+
 #### Quotes
+Quote Tweets are much like Retweets except that they include a new Tweet message.
 
   - Hashtags:
   - URLS: presence in a tweet is usually indicative the content being an index fora longer explanatory story pointed to by the UR
