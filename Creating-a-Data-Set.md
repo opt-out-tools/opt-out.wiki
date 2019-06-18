@@ -62,6 +62,7 @@ Decahose and Firehose have different sampling algorithms to the other endpoints 
 Within the non-hose APIs such as search, you then have different levels of access such as premium, enterprise etc which limit the rate at which you can retrieve data. This is not for all non-hose APIs but some such as search
 
 ### Sampling
+[Tampering with Sample API](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-018-0178-0)
 [Search API Sampling Bias](https://static1.squarespace.com/static/57efc8e020099ef24d19f28a/t/5a1f0bfaf9619ac246332767/1511984124823/Tromble+et+al%2C+Twitter+Data+Bias%2C+Working+Paper+Nov+2017.pdf)
 [Streaming API Sampling Bias](https://arxiv.org/abs/1401.7909)
     
