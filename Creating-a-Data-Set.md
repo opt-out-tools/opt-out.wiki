@@ -50,6 +50,7 @@ Quote Tweets are much like Retweets except that they include a new Tweet message
   - Emojis
   - Emojicons - the useful resource below talks about in sentiment analysis
 
+#### favourite_count
 ### Gathering Data from Twitter
 The documentation on the twitter API's is a bit of a mine field, so I'll try and make things as clear as possible.
 
@@ -88,7 +89,7 @@ Within the non-hose APIs such as search, you then have different levels of acces
 
 #### Tweet Metadata
    
-   - favorite_count:
+   - favorite_count: the number of tweets that given user has marked as favorite
    - in_reply_to_X: if not null, this means this tweet is in response to another tweet
    - retweet_count: tweets can be retweeted and the original tweet will keep this number
 
