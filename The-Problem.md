@@ -11,7 +11,7 @@ Equality online does not exist. Online spaces emulate the real world and hate is
 7. [Internet Governance Forum (2015) - Online Abuse and Gender-Based Violence Against Women](https://www.intgovforum.org/multilingual/content/online-abuse-and-gender-based-violence-against-women)
 8. [Pew Research Center - Online Harassment 2017](https://www.pewinternet.org/2017/07/11/online-harassment-2017/)
 9. [European Institute for Gender Equality - Cyber violence against women and girls](https://eige.europa.eu/publications/cyber-violence-against-women-and-girls)
-10. [Association for Progressive Communications - Online Gender Violence](https://www.apc.org/sites/default/files/APCSubmission_UNSR_VAW_GBV.pdf)
+10. [Association for Progressive Communications - Online Gender Violence](https://www.apc.org/en/pubs/online-gender-based-violence-submission-association-progressive-communications-united-nations)
 11. [Amnesty International - Toxic Twitter](https://www.amnesty.org/en/latest/research/2018/03/online-violence-against-women-chapter-1/)
 
 | No. | Details | Definitions | The Victims | The Perpetrators |  What | Remarks |
